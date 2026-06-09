@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#667eea;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        .profile-img{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            object-fit:cover;
+            margin-top:15px;
+            border:4px solid white;
+        }
+
+        nav{
+            background:#333;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-size:18px;
+        }
+
+        nav a:hover{
+            color:#667eea;
+        }
+
+        section{
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            margin:20px 0;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sushma Nalagatla</h1>
+
+        <img src="sushma.jpeg" alt="Profile Photo" class="profile-img">
+
+        <p>Java Developer | Web Developer | Student</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#activities">Activities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <div class="card">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am Sushma. I am interested in Java,
+                Web Development, SQL, and Problem Solving.
+            </p>
+        </div>
+    </section>
+
+    <!-- ✅ EDUCATION SECTION ADDED -->
+    <section id="education">
+        <div class="card">
+            <h2>Education Details</h2>
+            <ul>
+                <li><b>B.Tech (CSE)</b> - PBR VITS (2023 - 2027)</li>
+                <li><b>Intermediate (MPC)</b> - DRW Junior college (2021 - 2023)</li>
+                <li><b>SSC</b> -Sri karunamayi vidyalayam(2021)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="card">
+            <h2>Skills</h2>
+            <ul>
+                <li>Java</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="card">
+            <h2>Projects</h2>
+            <ul>
+                <li>Calculator using HTML, CSS, JavaScript</li>
+                <li>Login Page with Validation</li>
+                <li>Student Management System using Java</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="activities">
+        <div class="card">
+            <h2>Activities & Achievements</h2>
+            <ul>
+                <li>Participated in Coding Competitions</li>
+                <li>Completed Java Programming Certification</li>
+                <li>Built mini projects using HTML, CSS, JavaScript</li>
+                <li>Practiced problem solving on coding platforms</li>
+                <li>Attended technical workshops and seminars</li>
+                <li>Improved SQL database handling skills</li>
+                <li>Created personal portfolio website</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="card">
+            <h2>Contact</h2>
+            <p>Email: nalagatlasushma@gmail.com</p>
+            <p>Phone: +91 6304020557</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sushma Nalagatla. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
